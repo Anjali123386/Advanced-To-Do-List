@@ -46,3 +46,10 @@ Click **Export to CSV** and choose where to save `my_tasks.csv`.
 Here is the preview of the Advanced To-Do List Application.
 
 ![Advanced To-Do List Application](screenshots/todo-app.png)
+## Internship Details
+
+- **Organization:** Codtech IT Solutions Pvt. Ltd.
+- **Internship Domain:** Python Programming
+- **Internship ID:** CIS588
+- **Project Name:** To-Do-List-(Tkinter GUI)
+- **Project Type:** Internship Project
